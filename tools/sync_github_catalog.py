@@ -353,9 +353,13 @@ def main() -> int:
         run_self_test()
         return 0
 
-    apps_payload = json.load(open(APPS_JSON_PATH, encoding="utf-8"))
-    token = os.environ.get("GITHUB_TOKEN", "").strip()
-    new_cat, msg = build_catalog_payload(apps_payload, token=token)
+    try:
+        apps_payload = json.load(open(APPS_JSON_PATH, encoding="utf-8"))
+        token = os.environ.get("GITHUB_TOKEN", "").strip()
+        new_cat, msg = build_catalog_payload(apps_payload, token=token)
+    except Exception as exc:
+        print(f"[WARN] Unexpected sync error: {exc}", file=sys.stderr)
+        return 0 if args.allow_offline else 1
     if new_cat is None:
         print(f"[WARN] {msg}", file=sys.stderr)
         return 0 if args.allow_offline else 1

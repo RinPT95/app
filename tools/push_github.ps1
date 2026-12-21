@@ -1,4 +1,4 @@
-$ErrorActionPreference = 'Stop'
+$ErrorActionPreference = 'Continue'
 try {
     [Console]::InputEncoding  = [System.Text.Encoding]::UTF8
     [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
@@ -139,7 +139,7 @@ $pagesShortDisplay = "https://$($ghUser.ToLower()).github.io/$ghRepo"
 # Buoc 1: Kiem tra che do CNAME an toan (Mac dinh XOA CNAME o goc de link github.io chay ngay 100% khong loi DNS)
 $rootCname = Join-Path $rootDir "CNAME"
 $customCnameCfg = Join-Path $rootDir "config\CNAME.custom"
-$useCustom = Read-Host "Ban co muon kich hoat ten mien rieng rinapp.ap.net (CHI chon Y khi da tro DNS CNAME)? [mặc định N]"
+$useCustom = Read-Host "Ban co muon kich hoat ten mien rieng rinapp.ap.net (CHI chon Y khi da tro DNS CNAME)? [mac dinh N]"
 if ($useCustom -match '^[yY]') {
     $dnsOk = $false
     try {
@@ -217,8 +217,12 @@ if (-not $curMail) {
 }
 
 & $gitExe branch -M main 2>$null
-$remOut = & $gitExe remote remove origin 2>&1
-& $gitExe remote add origin $ghRemote
+$existingOrigins = & $gitExe remote 2>$null
+if ($existingOrigins -contains "origin") {
+    & $gitExe remote set-url origin $ghRemote 2>$null
+} else {
+    & $gitExe remote add origin $ghRemote 2>$null
+}
 
 # Thu tu dong tao kho neu may da dang nhap GitHub CLI (gh) va kho chua ton tai
 if ($ghExe) {

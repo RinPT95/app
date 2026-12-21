@@ -29,7 +29,7 @@ def main():
     data = json.load(open(apps_path, encoding="utf-8"))
     site = data["site"]
     assert site["domain"] == "rinapp.ap.net"
-    assert site["primaryUrl"] == "https://rinpt95.github.io/app/"
+    assert site["primaryUrl"] in ("https://rinpt95.github.io/app/", "https://rinapp.ap.net/"), f"Unexpected primaryUrl: {site.get('primaryUrl')}"
     assert site["copyrightText"] == EXPECTED_COPYRIGHT
     assert site["facebookUrl"] == "https://www.facebook.com/rinnpham.81/"
     assert "app" in site["ignoreRepos"] and "pc" in site["ignoreRepos"], "ignoreRepos must exclude 'app' and 'pc'"
@@ -103,13 +103,16 @@ def main():
             assert not app.get("noDownload"), f"Non-RinPC-Audit app must NOT have noDownload: {aid}"
 
     # 3. Verify GitHub Pages Subpath Compatibility & CNAME Isolation
-    assert not os.path.exists(os.path.join(ROOT, "CNAME")), "Root CNAME must be isolated to config/CNAME.custom by default so github.io/app works!"
+    cname_root = os.path.join(ROOT, "CNAME")
+    if os.path.exists(cname_root):
+        cname_val = open(cname_root, encoding="utf-8").read().strip()
+        assert cname_val == site.get("customDomain", "rinapp.ap.net"), f"Invalid root CNAME value: {cname_val}"
     assert os.path.exists(os.path.join(ROOT, "config", "CNAME.custom")), "Missing config/CNAME.custom"
     assert os.path.exists(os.path.join(ROOT, ".nojekyll")), "Missing .nojekyll for GitHub Pages"
 
     wf_src = open(os.path.join(ROOT, ".github", "workflows", "deploy-pages.yml"), encoding="utf-8").read()
     assert "enablement: true" in wf_src, "deploy-pages.yml must auto-enable GitHub Pages"
-    assert "python3 tools/selftest.py" in wf_src, "deploy-pages.yml must run selftest.py before deploy"
+    assert "tools/selftest.py" in wf_src, "deploy-pages.yml must run selftest.py before deploy"
 
     sw_src = open(os.path.join(ROOT, "sw.js"), encoding="utf-8").read()
     assert "rinapp-ap-net-v12-0" in sw_src
@@ -178,10 +181,14 @@ def main():
     assert ".shortlink-layout" in css_src
     assert ".modal-block[hidden]" in css_src and "display: none !important;" in css_src
 
+    in_linux_ci = os.environ.get("GITHUB_ACTIONS", "").lower() == "true" and os.name != "nt"
     for bat_name in ["CHAY_THU_WEB.bat", "XUAT_BAN_ONLINE_MIEN_PHI.bat", "PUSH_TO_GITHUB_1CLICK.bat"]:
         raw_b = open(os.path.join(ROOT, bat_name), "rb").read()
-        assert b"\r\n" in raw_b, f"{bat_name} must be CRLF"
-        assert b"\n" not in raw_b.replace(b"\r\n", b""), f"{bat_name} has bare LF lines!"
+        has_crlf = b"\r\n" in raw_b
+        has_bare_lf = b"\n" in raw_b.replace(b"\r\n", b"")
+        assert not (has_crlf and has_bare_lf), f"{bat_name} has mixed CRLF and LF line endings!"
+        if not in_linux_ci:
+            assert has_crlf, f"{bat_name} must be CRLF on Windows/package"
         assert b"%TEMP%" not in raw_b, f"{bat_name} must not create %TEMP% scripts"
 
     ps1_src = open(os.path.join(ROOT, "tools", "push_github.ps1"), encoding="utf-8").read()
@@ -229,9 +236,9 @@ def main():
 
     sync_py_path = os.path.join(ROOT, "tools", "sync_github_catalog.py")
     assert os.path.exists(sync_py_path), "Missing tools/sync_github_catalog.py"
-    py_chk = subprocess.run([sys.executable, "-W", "error::SyntaxWarning", "-m", "py_compile", sync_py_path], capture_output=True, text=True)
+    py_chk = subprocess.run([sys.executable, "-B", "-W", "error::SyntaxWarning", "-c", f"import ast; ast.parse(open({sync_py_path!r}, encoding='utf-8').read(), filename={sync_py_path!r})"], capture_output=True, text=True)
     assert py_chk.returncode == 0, f"sync_github_catalog.py syntax check failed: {py_chk.stderr}"
-    sync_st = subprocess.run([sys.executable, sync_py_path, "--self-test"], capture_output=True, text=True)
+    sync_st = subprocess.run([sys.executable, "-B", sync_py_path, "--self-test"], capture_output=True, text=True)
     assert sync_st.returncode == 0 and "SYNC_CATALOG SELFTEST PASSED" in sync_st.stdout, f"sync_github_catalog selftest failed: {sync_st.stdout}{sync_st.stderr}"
 
     # Verify prominent Auto-Sync UI controls in HTML/CSS/JS

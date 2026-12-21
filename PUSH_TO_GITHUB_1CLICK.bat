@@ -1,7 +1,7 @@
 @echo off
 chcp 65001 >nul
 setlocal
-title Day Website RinApp v11.0 len GitHub Pages ^& Tao Link Ngan (RinPT95/app)
+title Day Website RinApp v12.0 len GitHub Pages ^& Tao Link Ngan (RinPT95/app)
 pushd "%~dp0"
 
 if exist "tools\push_github.ps1" goto :RUN_PS
