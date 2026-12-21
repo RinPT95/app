@@ -1,0 +1,36 @@
+============================================================================
+KHO PHAN MEM RINAPP v12.0.0 - GOI PHAT HANH HOAN CHINH
+Copyright (c) - Tien Pham - BQLDA DTXD Cong trinh Nong Nghiep TP Dong Nai
+Facebook ho tro: https://www.facebook.com/rinnpham.81/
+Link Web Ngan  : https://rinpt95.github.io/app
+============================================================================
+
+1. CHAY THU & TU KIEM THU TREN WINDOWS
+   - Giai nen thu muc rinapp-ap-net ra o dia (khuyen dat ngoai OneDrive, vd D:\rinapp-ap-net).
+   - Nhap dup CHAY_THU_WEB.bat de xem truoc tai http://localhost:8080.
+   - Chay tu kiem thu ky thuat: python tools\selftest.py
+
+2. DAY LEN GITHUB THANH LINK ONLINE NGAN GON 1-CLICK (KHONG LOI)
+   - Nhap dup PUSH_TO_GITHUB_1CLICK.bat (hoac XUAT_BAN_ONLINE_MIEN_PHI.bat -> chon [1]).
+   - Cong cu tu dong kiem tra selftest, tranh xung dot CNAME, day len kho RinPT95/app,
+     kich hoat GitHub Pages tai https://rinpt95.github.io/app va tu dong tao Link Rut Gon
+     sieu ngan (is.gd) sao chep san vao Bo nho tam de gui Zalo / Messenger ngay.
+   - Tren giao dien Web cung tich hop san nut [Link ngan & QR] de quet ma QR Offline
+     mo truc tiep tren iPhone, iPad, Android hoac tai the QR (.PNG).
+
+3. DANH MUC 8 UNG DUNG DA HOAN THIEN & DONG BO
+   - RinPC Audit              : Chay truc tiep bang lenh PowerShell / CMD (khong can tai).
+   - ScannerRin v5.2.0        : Chon tai truc tiep 3 phien ban iOS / Android / PC.
+   - RinFix (Word & Excel)    : Giai nen -> nhap dup CAI_DAT_NGAY.bat (1-Click).
+   - RinKey v2.10.0           : Tu nhan dien Win 64-bit / 32-bit / macOS + tu tai font CAD.
+   - RinPDF Pro v5.5.2        : Bien tap PDF, tay nen scan Ctrl+R, ky so VGCA, AI OCR.
+   - Office Chuan Nghi dinh 30: Tai truc tiep .zip (22.2 KB) chuan Phu luc I ND 30/2020.
+   - RinWord Fix Add-in v1.1.0: Tai truc tiep .zip (18.3 KB) sua bang Word 1-Click.
+   - Rin ConvertPDF v1.1.0    : Chuyen doi PDF sang Word/Excel/PPTX/Anh bang AI OCR.
+
+4. QUY TAC PHAT TRIEN PHAN MEM
+   - Da tich hop san CLAUDE.md (tu du an RinPDF-Pro) va .agents/rules/quytrinhcode.md.
+
+5. CO CHE TU DONG CAP NHAT PHAN MEM MOI (v12.0.0)
+   - Tren web co nut [Cap nhat moi nhat] / [Cap nhat ngay] va cong tac [Tu dong cap nhat].
+   - GitHub Actions (sync-catalog.yml) tu dong quet kho RinPT95 moi 6 gio va tu redeploy web.
