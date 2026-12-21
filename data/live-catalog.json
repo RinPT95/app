@@ -1,8 +1,209 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "",
+  "syncedAt": "2026-12-21T13:38:42Z",
   "owner": "RinPT95",
-  "repos": [],
-  "releases": {},
-  "logos": {}
+  "repos": [
+    {
+      "name": "RinPC-Audit",
+      "full_name": "RinPT95/RinPC-Audit",
+      "description": "RinPC-Audit - Công cụ PowerShell kiểm tra nghiệm thu cấu hình phần cứng, bản quyền phần mềm, quét Virus/Hack Tools và xuất biên bản Word (.docx) toàn diện",
+      "homepage": "",
+      "default_branch": "main",
+      "pushed_at": "2026-12-20T12:13:53Z"
+    },
+    {
+      "name": "ScanRinPro",
+      "full_name": "RinPT95/ScanRinPro",
+      "description": "ScanRinPro v2.0 — Phần mềm quét tài liệu giấy A4 thông minh AI, tự bắt 4 điểm & làm phẳng không méo chữ (Liquid Glass UI)",
+      "homepage": "",
+      "default_branch": "main",
+      "pushed_at": "2026-12-21T04:08:29Z"
+    },
+    {
+      "name": "RinFix",
+      "full_name": "RinPT95/RinFix",
+      "description": "RinFix Suite v2.0.0 - Bộ Add-in Chuẩn hóa Bảng biểu, Phông chữ Times New Roman, Chính tả Tiếng Việt & Dàn trang Word / Excel (© Tiến Phạm - BQLDA ĐTXD Công trình Nông nghiệp TP Đồng Nai)",
+      "homepage": "",
+      "default_branch": "main",
+      "pushed_at": "2026-12-21T09:49:14Z"
+    },
+    {
+      "name": "RinPDF-Pro",
+      "full_name": "RinPT95/RinPDF-Pro",
+      "description": "",
+      "homepage": "",
+      "default_branch": "main",
+      "pushed_at": "2026-12-18T00:00:03Z"
+    },
+    {
+      "name": "RinKey",
+      "full_name": "RinPT95/RinKey",
+      "description": "RinKey - Phần mềm gõ Tiếng Việt hiện đại, siêu mượt cho Windows (Hỗ trợ Hook/IME & AutoCAD/MicroStation)",
+      "homepage": "",
+      "default_branch": "main",
+      "pushed_at": "2026-12-18T02:10:53Z"
+    },
+    {
+      "name": "Rin-ConvertPDF",
+      "full_name": "RinPT95/Rin-ConvertPDF",
+      "description": "Công cụ chuyển đổi và xử lý file PDF chuyên nghiệp.",
+      "homepage": "",
+      "default_branch": "main",
+      "pushed_at": "2026-12-05T14:02:41Z"
+    }
+  ],
+  "releases": {
+    "RinPT95/RinPC-Audit": {
+      "tag_name": "v1.0.0",
+      "published_at": "2026-12-19T05:02:24Z",
+      "assets": []
+    },
+    "RinPT95/ScanRinPro": {
+      "tag_name": "v5.2.0",
+      "published_at": "2026-12-20T15:26:42Z",
+      "assets": []
+    },
+    "RinPT95/RinFix": {
+      "tag_name": "v3.1.1",
+      "published_at": "2026-12-21T09:49:35Z",
+      "assets": [
+        {
+          "name": "RinFix_Office_Suite_v3.1.1.zip",
+          "browser_download_url": "https://github.com/RinPT95/RinFix/releases/download/v3.1.1/RinFix_Office_Suite_v3.1.1.zip",
+          "size": 94816,
+          "download_count": 1,
+          "digest": "sha256:f5ec706305ec46376581d3ae0ecd95f7bcde237fa0f4c3e67d7ef63dca1ebbb7"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "browser_download_url": "https://github.com/RinPT95/RinFix/releases/download/v3.1.1/SHA256SUMS.txt",
+          "size": 98,
+          "download_count": 1,
+          "digest": "sha256:27dc05bc741cd7bd395ec78fef721a33587758720b57b43a8ffc59b8482598b5"
+        }
+      ]
+    },
+    "RinPT95/RinPDF-Pro": {
+      "tag_name": "v5.5.2",
+      "published_at": "2026-12-18T00:05:12Z",
+      "assets": [
+        {
+          "name": "RinPDF_Pro_v5.5.2_SetupPackage_Win64.zip",
+          "browser_download_url": "https://github.com/RinPT95/RinPDF-Pro/releases/download/v5.5.2/RinPDF_Pro_v5.5.2_SetupPackage_Win64.zip",
+          "size": 145532814,
+          "download_count": 1,
+          "digest": "sha256:d498f975220cf7611800e89a6f428e5a1d33e4af215670ab4dd4c6043f37a2ab"
+        },
+        {
+          "name": "Setup_RinPDF_Pro_v5.5.2.exe",
+          "browser_download_url": "https://github.com/RinPT95/RinPDF-Pro/releases/download/v5.5.2/Setup_RinPDF_Pro_v5.5.2.exe",
+          "size": 145448738,
+          "download_count": 5,
+          "digest": "sha256:97d44d4aac64111226d1a674bbb96f9a4f3ceeae03313c8bfbfe6f96cbbcca2c"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "browser_download_url": "https://github.com/RinPT95/RinPDF-Pro/releases/download/v5.5.2/SHA256SUMS.txt",
+          "size": 203,
+          "download_count": 4,
+          "digest": "sha256:437377e338afaca94c3bf6c93067f6bfd8d7d69ab4afa6b80f76b42fcc32a42b"
+        }
+      ]
+    },
+    "RinPT95/RinKey": {
+      "tag_name": "v2.10.0",
+      "published_at": "2026-12-18T02:14:43Z",
+      "assets": [
+        {
+          "name": "RinKey_macOS_Universal_2.10.0.dmg",
+          "browser_download_url": "https://github.com/RinPT95/RinKey/releases/download/v2.10.0/RinKey_macOS_Universal_2.10.0.dmg",
+          "size": 1099723,
+          "download_count": 1,
+          "digest": "sha256:556c25be2f796eefa248fc7c5f6732b6d029600d7e598943c71ebca712385288"
+        },
+        {
+          "name": "RinKey_macOS_Universal_2.10.0.zip",
+          "browser_download_url": "https://github.com/RinPT95/RinKey/releases/download/v2.10.0/RinKey_macOS_Universal_2.10.0.zip",
+          "size": 796000,
+          "download_count": 1,
+          "digest": "sha256:d2a50249117fa4068e74373aca845b840aead865bd4831f8f08f69823da29ad5"
+        },
+        {
+          "name": "RinKey_Portable_2.10.0.exe",
+          "browser_download_url": "https://github.com/RinPT95/RinKey/releases/download/v2.10.0/RinKey_Portable_2.10.0.exe",
+          "size": 1611776,
+          "download_count": 2,
+          "digest": "sha256:f161f415abf3c44b4d4fb745fde5f35829016abf80bc768bb12330458fec0b6e"
+        },
+        {
+          "name": "RinKey_Portable_2.10.0_win-x64.zip",
+          "browser_download_url": "https://github.com/RinPT95/RinKey/releases/download/v2.10.0/RinKey_Portable_2.10.0_win-x64.zip",
+          "size": 31169551,
+          "download_count": 1,
+          "digest": "sha256:f0e0639d4b9f45acbaaae69c21b6d5a874e7336abe0474a2ce4bce8b38896f55"
+        },
+        {
+          "name": "RinKey_Portable_2.10.0_win-x86.zip",
+          "browser_download_url": "https://github.com/RinPT95/RinKey/releases/download/v2.10.0/RinKey_Portable_2.10.0_win-x86.zip",
+          "size": 28612432,
+          "download_count": 1,
+          "digest": "sha256:580b6f1d3a202b69d418d50688da355d4f486432c1233ba13993e9a3669473b7"
+        },
+        {
+          "name": "RinKey_Setup_2.10.0.exe",
+          "browser_download_url": "https://github.com/RinPT95/RinKey/releases/download/v2.10.0/RinKey_Setup_2.10.0.exe",
+          "size": 24233347,
+          "download_count": 4,
+          "digest": "sha256:2e5126371739075b2464ad11735c9a6cca521c0c43575d149fdd47ce44d1c974"
+        },
+        {
+          "name": "RinKey_Setup_2.10.0_x86.exe",
+          "browser_download_url": "https://github.com/RinPT95/RinKey/releases/download/v2.10.0/RinKey_Setup_2.10.0_x86.exe",
+          "size": 22149228,
+          "download_count": 1,
+          "digest": "sha256:91434e95151b022e29fdc7cb492102b76e6c6e464da4ada4610c6de5291f1dc8"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "browser_download_url": "https://github.com/RinPT95/RinKey/releases/download/v2.10.0/SHA256SUMS.txt",
+          "size": 679,
+          "download_count": 4,
+          "digest": "sha256:41977bfbe2a362528f2a4d16e59f2611fd595a00a8d00e3144c0c00c70c8375a"
+        }
+      ]
+    },
+    "RinPT95/Rin-ConvertPDF": {
+      "tag_name": "v1.1.0",
+      "published_at": "2026-12-05T14:05:29Z",
+      "assets": [
+        {
+          "name": "Rin_ConvertPDF_v1.1.0_SetupPackage_Win64.zip",
+          "browser_download_url": "https://github.com/RinPT95/Rin-ConvertPDF/releases/download/v1.1.0/Rin_ConvertPDF_v1.1.0_SetupPackage_Win64.zip",
+          "size": 143298362,
+          "download_count": 1,
+          "digest": "sha256:91f44eae45a13cf91db28533ee0ac078b4342baa7589753962dd16d73d3000b4"
+        },
+        {
+          "name": "Setup_RinConvertPDF_v1.1.0.exe",
+          "browser_download_url": "https://github.com/RinPT95/Rin-ConvertPDF/releases/download/v1.1.0/Setup_RinConvertPDF_v1.1.0.exe",
+          "size": 143588175,
+          "download_count": 3,
+          "digest": "sha256:2f286b7272fee56b6cf58205271bcb5ab4f249beda9bd92832a555acea44e633"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "browser_download_url": "https://github.com/RinPT95/Rin-ConvertPDF/releases/download/v1.1.0/SHA256SUMS.txt",
+          "size": 210,
+          "download_count": 2,
+          "digest": "sha256:fc47403912dfdbf2350c4f4b60a4817c571ab72da4c25e034398c489ddceb734"
+        }
+      ]
+    }
+  },
+  "logos": {
+    "RinPT95/ScanRinPro": "https://raw.githubusercontent.com/RinPT95/ScanRinPro/main/public/icons/logo-scannerrin.svg",
+    "RinPT95/RinPDF-Pro": "https://raw.githubusercontent.com/RinPT95/RinPDF-Pro/main/assets/rinpdf_logo.png",
+    "RinPT95/RinKey": "https://raw.githubusercontent.com/RinPT95/RinKey/main/macos/Resources/RinKey_Logo.png",
+    "RinPT95/Rin-ConvertPDF": "https://raw.githubusercontent.com/RinPT95/Rin-ConvertPDF/main/assets/rinconvertpdf_logo.png"
+  }
 }
