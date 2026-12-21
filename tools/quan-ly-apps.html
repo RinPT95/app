@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Quản lý danh sách phần mềm &amp; Link ngắn | RinApp v11.0</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body>
+  <div class="optical-backdrop" aria-hidden="true">
+    <div class="caustic caustic-1"></div>
+    <div class="caustic caustic-2"></div>
+  </div>
+
+  <header class="site-header is-scrolled">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand">
+        <img src="../assets/logo.svg" alt="Logo RinApp" class="brand-logo" width="34" height="34" />
+        <span class="brand-name">rinapp<span class="brand-tld">.ap.net</span></span>
+      </a>
+      <div class="admin-top-actions">
+        <a href="../index.html" class="nav-link">Xem trang chủ</a>
+        <button type="button" id="exportJsonBtn" class="btn-primary btn-compact">Tải về apps.json</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container admin-main">
+    <section class="admin-intro">
+      <h1 class="section-title">Quản lý phần mềm, Link ngắn &amp; Bản quyền (v11.0)</h1>
+      <p class="section-desc">Chỉnh sửa thông tin chuẩn v11.0, cấu hình Link ngắn đa thiết bị, dấu bản quyền <strong>Copyright © - Tiến Phạm - BQLDA ĐTXD Công trình Nông Nghiệp TP Đồng Nai</strong> và nhấn <strong>Tải về apps.json</strong> để cập nhật <code>data/apps.json</code>.</p>
+    </section>
+
+    <section class="liquid-surface admin-panel admin-site-bar">
+      <div class="form-row-2">
+        <label class="field">
+          <span>Tài khoản đồng bộ phần mềm tự động</span>
+          <input type="text" id="sGithubOwner" class="field-input" value="RinPT95" />
+        </label>
+        <label class="field">
+          <span>Kho bỏ qua không hiển thị (ngăn cách bằng dấu phẩy)</span>
+          <input type="text" id="sIgnoreRepos" class="field-input" value="app, pc, rinapp-web, rinapp.ap.net, rinapp, RinPT95, rinpt95.github.io, RinPT95.github.io, Amperes-pro-" />
+        </label>
+      </div>
+      <div class="form-row-2">
+        <label class="field">
+          <span>Link Web ngắn chính thức (GitHub Pages / Tên miền)</span>
+          <input type="text" id="sPrimaryUrl" class="field-input" value="https://rinpt95.github.io/app/" />
+        </label>
+        <label class="field">
+          <span>Link rút gọn siêu ngắn cố định (ví dụ is.gd/... — tùy chọn)</span>
+          <input type="text" id="sShortUrl" class="field-input" placeholder="https://is.gd/..." />
+        </label>
+      </div>
+      <label class="field">
+        <span>Dấu bản quyền thống nhất toàn trang</span>
+        <input type="text" id="sCopyright" class="field-input" value="Copyright © - Tiến Phạm - BQLDA ĐTXD Công trình Nông Nghiệp TP Đồng Nai" />
+      </label>
+    </section>
+
+    <div class="admin-layout">
+      <section class="liquid-surface admin-panel">
+        <div class="panel-head">
+          <h2 class="modal-subheading">Danh sách hiện tại (<span id="adminCount">0</span>)</h2>
+          <button type="button" id="newAppBtn" class="text-action-btn">+ Thêm mới</button>
+        </div>
+        <div id="adminList" class="admin-list"></div>
+      </section>
+
+      <section class="liquid-surface admin-panel">
+        <h2 class="modal-subheading" id="formHeading">Chỉnh sửa thông tin</h2>
+        <form id="appForm" class="admin-form">
+          <div class="logo-preview-bar">
+            <div class="logo-preview-box liquid-surface">
+              <img id="logoPreviewImg" src="../assets/icons/rinpdf-pro.svg" alt="Xem trước logo ứng dụng" width="56" height="56" />
+            </div>
+            <div class="logo-preview-info">
+              <p class="logo-preview-title" id="logoPreviewStatus">Đang hiển thị biểu tượng dự phòng cục bộ</p>
+              <button type="button" id="testGithubLogoBtn" class="text-action-btn">Kiểm tra &amp; kéo logo thật từ kho lưu trữ</button>
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <label class="field">
+              <span>Tên phần mềm / tiện ích</span>
+              <input type="text" id="fName" class="field-input" required placeholder="RinPDF Pro" />
+            </label>
+            <label class="field">
+              <span>Mã định danh (URL ?app=...)</span>
+              <input type="text" id="fId" class="field-input" required placeholder="rinpdf-pro" />
+            </label>
+          </div>
+
+          <div class="form-row-2">
+            <label class="field">
+              <span>Kho nguồn đồng bộ (user/repo)</span>
+              <input type="text" id="fRepo" class="field-input" placeholder="RinPT95/RinPDF-Pro" />
+            </label>
+            <label class="field">
+              <span>Đường dẫn logo trong kho nguồn (để trống để tự tìm)</span>
+              <input type="text" id="fGithubLogoPath" class="field-input" placeholder="Ví dụ: assets/rinpdf_logo.png" />
+            </label>
+          </div>
+
+          <div class="form-row-3">
+            <label class="field">
+              <span>Danh mục</span>
+              <input type="text" id="fCategory" class="field-input" required placeholder="Văn phòng, Hệ thống, Tiện ích Office" />
+            </label>
+            <label class="field">
+              <span>Loại công cụ</span>
+              <select id="fType" class="field-input">
+                <option value="desktop">Phần mềm Máy tính</option>
+                <option value="office-tool">Tiện ích Office (.zip)</option>
+                <option value="multiplatform">Đa nền tảng (iOS/Android/PC)</option>
+                <option value="cli-guide">Hướng dẫn dòng lệnh (CLI)</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Ảnh bìa xem trước</span>
+              <select id="fCover" class="field-input">
+                <option value="assets/showcase/rinpdf-stage.png">Biên tập PDF</option>
+                <option value="assets/showcase/scannerrin-stage.png">ScannerRin Đa nền tảng</option>
+                <option value="assets/showcase/convertpdf-stage.png">Chuyển đổi AI OCR</option>
+                <option value="assets/showcase/rinkey-stage.png">Bàn phím tiếng Việt</option>
+                <option value="assets/showcase/office-nd30-stage.png">Office Chuẩn NĐ30</option>
+                <option value="assets/showcase/rinwordfix-stage.png">Bảng biểu Word Add-in</option>
+                <option value="assets/showcase/rinfix-stage.png">RinFix Word &amp; Excel</option>
+                <option value="assets/showcase/rinpc-audit-stage.png">RinPC Audit CLI</option>
+                <option value="assets/showcase/generic-stage.png">Mặc định</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="form-row-2">
+            <label class="field">
+              <span>Đường dẫn logo cục bộ (assets/icons/...)</span>
+              <input type="text" id="fIcon" class="field-input" required placeholder="assets/icons/rinpdf-pro.svg" />
+            </label>
+            <label class="field">
+              <span>Đường dẫn tệp tải trực tiếp (.exe / .zip / downloads/...)</span>
+              <input type="text" id="fDownload" class="field-input" placeholder="downloads/TenTool.zip" />
+            </label>
+          </div>
+
+          <label class="field">
+            <span>Mô tả ngắn (ngoài thẻ sản phẩm)</span>
+            <textarea id="fShortDesc" class="field-input" rows="2" required></textarea>
+          </label>
+
+          <label class="field">
+            <span>Giới thiệu sơ lược về phần mềm (overview)</span>
+            <textarea id="fFullDesc" class="field-input" rows="3"></textarea>
+          </label>
+
+          <label class="field">
+            <span>Chức năng nổi bật và đặc biệt (mỗi dòng 1 ý)</span>
+            <textarea id="fFeatures" class="field-input" rows="5"></textarea>
+          </label>
+
+          <label class="field">
+            <span>Hướng dẫn cài đặt chi tiết (mỗi dòng 1 bước — bắt đầu từ giải nén)</span>
+            <textarea id="fInstallSteps" class="field-input" rows="4"></textarea>
+          </label>
+
+          <div class="form-row-2">
+            <label class="field">
+              <span>Tương thích hệ điều hành</span>
+              <input type="text" id="fOs" class="field-input" value="Windows 10 / 11 (64-bit)" />
+            </label>
+            <label class="field">
+              <span>Yêu cầu cấu hình tối thiểu (mỗi dòng 1 ý)</span>
+              <textarea id="fReq" class="field-input" rows="3"></textarea>
+            </label>
+          </div>
+
+          <div class="form-actions">
+            <button type="button" id="deleteAppBtn" class="text-action-btn danger-btn" hidden>Xóa mục này</button>
+            <button type="submit" class="btn-primary">Lưu vào danh sách</button>
+          </div>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <div class="toast liquid-surface" id="adminToast" role="status" aria-live="polite" hidden></div>
+  <script src="admin.js" defer></script>
+</body>
+</html>

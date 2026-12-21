@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bg-scanrin" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="52%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+    <radialGradient id="spec-scanrin" cx="26%" cy="20%" r="62%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim-scanrin" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.56"/>
+    </linearGradient>
+    <filter id="drop-scanrin" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="2.2" flood-color="#0C4A6E" flood-opacity="0.48"/>
+    </filter>
+  </defs>
+  <rect x="3" y="3" width="58" height="58" rx="16" fill="url(#bg-scanrin)"/>
+  <circle cx="46" cy="48" r="16" fill="#FFFFFF" fill-opacity="0.14"/>
+  <rect x="3" y="3" width="58" height="58" rx="16" fill="url(#spec-scanrin)"/>
+  <rect x="8" y="8" width="48" height="48" rx="12" fill="#FFFFFF" fill-opacity="0.10" stroke="#FFFFFF" stroke-opacity="0.24" stroke-width="1"/>
+  <g filter="url(#drop-scanrin)">
+    <path d="M16 24V19C16 17.3 17.3 16 19 16H24" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+    <path d="M48 24V19C48 17.3 46.7 16 45 16H40" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+    <path d="M16 40V45C16 46.7 17.3 48 19 48H24" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+    <path d="M48 40V45C48 46.7 46.7 48 45 48H40" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+    <rect x="21" y="21" width="22" height="22" rx="4" fill="#FFFFFF" fill-opacity="0.94"/>
+    <rect x="25" y="25.5" width="7" height="8" rx="1.6" fill="#0284C7" fill-opacity="0.85"/>
+    <rect x="34" y="26" width="5.5" height="2.4" rx="1.2" fill="#0F172A" fill-opacity="0.75"/>
+    <rect x="34" y="30.5" width="5.5" height="2.4" rx="1.2" fill="#0F172A" fill-opacity="0.55"/>
+    <rect x="25" y="36.5" width="14.5" height="2.4" rx="1.2" fill="#0F172A" fill-opacity="0.45"/>
+    <line x1="15" y1="32" x2="49" y2="32" stroke="#38BDF8" stroke-width="2.8" stroke-linecap="round"/>
+  </g>
+  <rect x="3.5" y="3.5" width="57" height="57" rx="15.5" stroke="url(#rim-scanrin)" stroke-width="1.3"/>
+</svg>

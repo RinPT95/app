@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bg-vietdoc" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818CF8"/>
+      <stop offset="52%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <radialGradient id="spec-vietdoc" cx="26%" cy="20%" r="62%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.68"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim-vietdoc" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.90"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.54"/>
+    </linearGradient>
+    <filter id="drop-vietdoc" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="2.2" flood-color="#0F172A" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <rect x="3" y="3" width="58" height="58" rx="16" fill="url(#bg-vietdoc)"/>
+  <circle cx="46" cy="48" r="16" fill="#FFFFFF" fill-opacity="0.14"/>
+  <rect x="3" y="3" width="58" height="58" rx="16" fill="url(#spec-vietdoc)"/>
+  <rect x="8" y="8" width="48" height="48" rx="12" fill="#FFFFFF" fill-opacity="0.10" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1"/>
+  <g filter="url(#drop-vietdoc)"><rect x="26" y="15" width="12" height="20" rx="6" fill="#FFFFFF" fill-opacity="0.95"/>
+           <path d="M20 30C20 36.6 25.4 42 32 42C38.6 42 44 36.6 44 30" stroke="#E0E7FF" stroke-width="3" stroke-linecap="round"/>
+           <path d="M32 42V48M26.5 48H37.5" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/></g>
+  <rect x="3.5" y="3.5" width="57" height="57" rx="15.5" stroke="url(#rim-vietdoc)" stroke-width="1.3"/>
+</svg>

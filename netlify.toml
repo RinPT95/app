@@ -1,0 +1,19 @@
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "http://rinapp.ap.net/*"
+  to = "https://rinapp.ap.net/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.rinapp.ap.net/*"
+  to = "https://rinapp.ap.net/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/*"
+  to = "/404.html"
+  status = 404

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bg-rinclean" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="52%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#064E3B"/>
+    </linearGradient>
+    <radialGradient id="spec-rinclean" cx="26%" cy="20%" r="62%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.68"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim-rinclean" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.90"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.54"/>
+    </linearGradient>
+    <filter id="drop-rinclean" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="2.2" flood-color="#064E3B" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <rect x="3" y="3" width="58" height="58" rx="16" fill="url(#bg-rinclean)"/>
+  <circle cx="46" cy="48" r="16" fill="#FFFFFF" fill-opacity="0.14"/>
+  <rect x="3" y="3" width="58" height="58" rx="16" fill="url(#spec-rinclean)"/>
+  <rect x="8" y="8" width="48" height="48" rx="12" fill="#FFFFFF" fill-opacity="0.10" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1"/>
+  <g filter="url(#drop-rinclean)"><path d="M32 14L46 19.5V31.5C46 40.5 39.8 47.4 32 50C24.2 47.4 18 40.5 18 31.5V19.5L32 14Z" fill="#FFFFFF" fill-opacity="0.93"/>
+           <path d="M26 32.5L30.2 36.8L39 27.5" stroke="#0284C7" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <rect x="3.5" y="3.5" width="57" height="57" rx="15.5" stroke="url(#rim-rinclean)" stroke-width="1.3"/>
+</svg>
