@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-21T13:38:42Z",
+  "syncedAt": "2026-12-24T12:51:53Z",
   "owner": "RinPT95",
   "repos": [
     {
@@ -153,7 +153,7 @@
           "name": "RinKey_Setup_2.10.0.exe",
           "browser_download_url": "https://github.com/RinPT95/RinKey/releases/download/v2.10.0/RinKey_Setup_2.10.0.exe",
           "size": 24233347,
-          "download_count": 4,
+          "download_count": 5,
           "digest": "sha256:2e5126371739075b2464ad11735c9a6cca521c0c43575d149fdd47ce44d1c974"
         },
         {
