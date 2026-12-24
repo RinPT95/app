@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-24T12:51:53Z",
+  "syncedAt": "2026-12-24T22:15:13Z",
   "owner": "RinPT95",
   "repos": [
     {
@@ -41,7 +41,7 @@
       "description": "RinKey - Phần mềm gõ Tiếng Việt hiện đại, siêu mượt cho Windows (Hỗ trợ Hook/IME & AutoCAD/MicroStation)",
       "homepage": "",
       "default_branch": "main",
-      "pushed_at": "2026-12-18T02:10:53Z"
+      "pushed_at": "2026-12-24T18:15:19Z"
     },
     {
       "name": "Rin-ConvertPDF",
@@ -111,64 +111,64 @@
       ]
     },
     "RinPT95/RinKey": {
-      "tag_name": "v2.10.0",
-      "published_at": "2026-12-18T02:14:43Z",
+      "tag_name": "v2.10.1",
+      "published_at": "2026-12-24T18:23:47Z",
       "assets": [
         {
-          "name": "RinKey_macOS_Universal_2.10.0.dmg",
-          "browser_download_url": "https://github.com/RinPT95/RinKey/releases/download/v2.10.0/RinKey_macOS_Universal_2.10.0.dmg",
-          "size": 1099723,
+          "name": "RinKey_macOS_Universal_2.10.1.dmg",
+          "browser_download_url": "https://github.com/RinPT95/RinKey/releases/download/v2.10.1/RinKey_macOS_Universal_2.10.1.dmg",
+          "size": 1099840,
           "download_count": 1,
-          "digest": "sha256:556c25be2f796eefa248fc7c5f6732b6d029600d7e598943c71ebca712385288"
+          "digest": "sha256:ec173424b74b79141095c4494e9b0e85941713331f46220e59ed86ac05d21e05"
         },
         {
-          "name": "RinKey_macOS_Universal_2.10.0.zip",
-          "browser_download_url": "https://github.com/RinPT95/RinKey/releases/download/v2.10.0/RinKey_macOS_Universal_2.10.0.zip",
-          "size": 796000,
+          "name": "RinKey_macOS_Universal_2.10.1.zip",
+          "browser_download_url": "https://github.com/RinPT95/RinKey/releases/download/v2.10.1/RinKey_macOS_Universal_2.10.1.zip",
+          "size": 796092,
           "download_count": 1,
-          "digest": "sha256:d2a50249117fa4068e74373aca845b840aead865bd4831f8f08f69823da29ad5"
+          "digest": "sha256:aeda9498d680011cf79f35b51f4490881e7fc909790202c3983dcb9601700fcc"
         },
         {
-          "name": "RinKey_Portable_2.10.0.exe",
-          "browser_download_url": "https://github.com/RinPT95/RinKey/releases/download/v2.10.0/RinKey_Portable_2.10.0.exe",
-          "size": 1611776,
+          "name": "RinKey_Portable_2.10.1.exe",
+          "browser_download_url": "https://github.com/RinPT95/RinKey/releases/download/v2.10.1/RinKey_Portable_2.10.1.exe",
+          "size": 1614336,
+          "download_count": 1,
+          "digest": "sha256:2efa21e476989b77ec27f4597288b7240f240ee200bd525fe1fae83df9f3e40f"
+        },
+        {
+          "name": "RinKey_Portable_2.10.1_win-x64.zip",
+          "browser_download_url": "https://github.com/RinPT95/RinKey/releases/download/v2.10.1/RinKey_Portable_2.10.1_win-x64.zip",
+          "size": 31170321,
+          "download_count": 1,
+          "digest": "sha256:a54ee8e6bfbb2425635844baba025e4c4fff50e68c000a353af751f2df84ae82"
+        },
+        {
+          "name": "RinKey_Portable_2.10.1_win-x86.zip",
+          "browser_download_url": "https://github.com/RinPT95/RinKey/releases/download/v2.10.1/RinKey_Portable_2.10.1_win-x86.zip",
+          "size": 28613186,
+          "download_count": 1,
+          "digest": "sha256:45fb25cbdb347c736fc962e249255cbfd784de00bb73915f3790fefaa4a8207b"
+        },
+        {
+          "name": "RinKey_Setup_2.10.1.exe",
+          "browser_download_url": "https://github.com/RinPT95/RinKey/releases/download/v2.10.1/RinKey_Setup_2.10.1.exe",
+          "size": 24229768,
           "download_count": 2,
-          "digest": "sha256:f161f415abf3c44b4d4fb745fde5f35829016abf80bc768bb12330458fec0b6e"
+          "digest": "sha256:5f2ae17c4abe6e259af62aecbe1394e7645041b2ce95a77f1fa5293f876fb705"
         },
         {
-          "name": "RinKey_Portable_2.10.0_win-x64.zip",
-          "browser_download_url": "https://github.com/RinPT95/RinKey/releases/download/v2.10.0/RinKey_Portable_2.10.0_win-x64.zip",
-          "size": 31169551,
+          "name": "RinKey_Setup_2.10.1_x86.exe",
+          "browser_download_url": "https://github.com/RinPT95/RinKey/releases/download/v2.10.1/RinKey_Setup_2.10.1_x86.exe",
+          "size": 22150476,
           "download_count": 1,
-          "digest": "sha256:f0e0639d4b9f45acbaaae69c21b6d5a874e7336abe0474a2ce4bce8b38896f55"
-        },
-        {
-          "name": "RinKey_Portable_2.10.0_win-x86.zip",
-          "browser_download_url": "https://github.com/RinPT95/RinKey/releases/download/v2.10.0/RinKey_Portable_2.10.0_win-x86.zip",
-          "size": 28612432,
-          "download_count": 1,
-          "digest": "sha256:580b6f1d3a202b69d418d50688da355d4f486432c1233ba13993e9a3669473b7"
-        },
-        {
-          "name": "RinKey_Setup_2.10.0.exe",
-          "browser_download_url": "https://github.com/RinPT95/RinKey/releases/download/v2.10.0/RinKey_Setup_2.10.0.exe",
-          "size": 24233347,
-          "download_count": 5,
-          "digest": "sha256:2e5126371739075b2464ad11735c9a6cca521c0c43575d149fdd47ce44d1c974"
-        },
-        {
-          "name": "RinKey_Setup_2.10.0_x86.exe",
-          "browser_download_url": "https://github.com/RinPT95/RinKey/releases/download/v2.10.0/RinKey_Setup_2.10.0_x86.exe",
-          "size": 22149228,
-          "download_count": 1,
-          "digest": "sha256:91434e95151b022e29fdc7cb492102b76e6c6e464da4ada4610c6de5291f1dc8"
+          "digest": "sha256:cb223536abc7471ce7f17e93f6b7bd6f37ecf45fe247b514bca31ee794972fe0"
         },
         {
           "name": "SHA256SUMS.txt",
-          "browser_download_url": "https://github.com/RinPT95/RinKey/releases/download/v2.10.0/SHA256SUMS.txt",
+          "browser_download_url": "https://github.com/RinPT95/RinKey/releases/download/v2.10.1/SHA256SUMS.txt",
           "size": 679,
-          "download_count": 4,
-          "digest": "sha256:41977bfbe2a362528f2a4d16e59f2611fd595a00a8d00e3144c0c00c70c8375a"
+          "download_count": 2,
+          "digest": "sha256:1798e2ca75d453e7014554500eba14b1d40daf990fe43206c5c453570c8843c6"
         }
       ]
     },
