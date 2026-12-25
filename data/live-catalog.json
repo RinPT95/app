@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-24T22:15:13Z",
+  "syncedAt": "2026-12-25T03:32:28Z",
   "owner": "RinPT95",
   "repos": [
     {
@@ -33,7 +33,7 @@
       "description": "",
       "homepage": "",
       "default_branch": "main",
-      "pushed_at": "2026-12-18T00:00:03Z"
+      "pushed_at": "2026-12-25T02:17:26Z"
     },
     {
       "name": "RinKey",
@@ -84,29 +84,29 @@
       ]
     },
     "RinPT95/RinPDF-Pro": {
-      "tag_name": "v5.5.2",
-      "published_at": "2026-12-18T00:05:12Z",
+      "tag_name": "v5.5.3",
+      "published_at": "2026-12-25T02:21:47Z",
       "assets": [
         {
-          "name": "RinPDF_Pro_v5.5.2_SetupPackage_Win64.zip",
-          "browser_download_url": "https://github.com/RinPT95/RinPDF-Pro/releases/download/v5.5.2/RinPDF_Pro_v5.5.2_SetupPackage_Win64.zip",
-          "size": 145532814,
+          "name": "RinPDF_Pro_v5.5.3_SetupPackage_Win64.zip",
+          "browser_download_url": "https://github.com/RinPT95/RinPDF-Pro/releases/download/v5.5.3/RinPDF_Pro_v5.5.3_SetupPackage_Win64.zip",
+          "size": 145603135,
           "download_count": 1,
-          "digest": "sha256:d498f975220cf7611800e89a6f428e5a1d33e4af215670ab4dd4c6043f37a2ab"
+          "digest": "sha256:d1cebf18bc9e411efdeaba74a2a849b64582f3a41497eb07c715ca7562cae425"
         },
         {
-          "name": "Setup_RinPDF_Pro_v5.5.2.exe",
-          "browser_download_url": "https://github.com/RinPT95/RinPDF-Pro/releases/download/v5.5.2/Setup_RinPDF_Pro_v5.5.2.exe",
-          "size": 145448738,
-          "download_count": 5,
-          "digest": "sha256:97d44d4aac64111226d1a674bbb96f9a4f3ceeae03313c8bfbfe6f96cbbcca2c"
+          "name": "Setup_RinPDF_Pro_v5.5.3.exe",
+          "browser_download_url": "https://github.com/RinPT95/RinPDF-Pro/releases/download/v5.5.3/Setup_RinPDF_Pro_v5.5.3.exe",
+          "size": 145520217,
+          "download_count": 2,
+          "digest": "sha256:61db4763974f0cddb98127f9beaa79cca00d8a5dbc9830420fa6ff239394f1b4"
         },
         {
           "name": "SHA256SUMS.txt",
-          "browser_download_url": "https://github.com/RinPT95/RinPDF-Pro/releases/download/v5.5.2/SHA256SUMS.txt",
+          "browser_download_url": "https://github.com/RinPT95/RinPDF-Pro/releases/download/v5.5.3/SHA256SUMS.txt",
           "size": 203,
-          "download_count": 4,
-          "digest": "sha256:437377e338afaca94c3bf6c93067f6bfd8d7d69ab4afa6b80f76b42fcc32a42b"
+          "download_count": 2,
+          "digest": "sha256:979db10e9b8191f27fccdb49703db80a23a63a06157c795ed9298334b764cf8e"
         }
       ]
     },
