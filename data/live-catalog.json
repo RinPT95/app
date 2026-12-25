@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-25T03:32:28Z",
+  "syncedAt": "2026-12-25T12:43:26Z",
   "owner": "RinPT95",
   "repos": [
     {
@@ -98,14 +98,14 @@
           "name": "Setup_RinPDF_Pro_v5.5.3.exe",
           "browser_download_url": "https://github.com/RinPT95/RinPDF-Pro/releases/download/v5.5.3/Setup_RinPDF_Pro_v5.5.3.exe",
           "size": 145520217,
-          "download_count": 2,
+          "download_count": 3,
           "digest": "sha256:61db4763974f0cddb98127f9beaa79cca00d8a5dbc9830420fa6ff239394f1b4"
         },
         {
           "name": "SHA256SUMS.txt",
           "browser_download_url": "https://github.com/RinPT95/RinPDF-Pro/releases/download/v5.5.3/SHA256SUMS.txt",
           "size": 203,
-          "download_count": 2,
+          "download_count": 3,
           "digest": "sha256:979db10e9b8191f27fccdb49703db80a23a63a06157c795ed9298334b764cf8e"
         }
       ]
@@ -139,7 +139,7 @@
           "name": "RinKey_Portable_2.10.1_win-x64.zip",
           "browser_download_url": "https://github.com/RinPT95/RinKey/releases/download/v2.10.1/RinKey_Portable_2.10.1_win-x64.zip",
           "size": 31170321,
-          "download_count": 1,
+          "download_count": 2,
           "digest": "sha256:a54ee8e6bfbb2425635844baba025e4c4fff50e68c000a353af751f2df84ae82"
         },
         {
