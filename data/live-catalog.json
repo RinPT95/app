@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-25T12:43:26Z",
+  "syncedAt": "2026-12-25T22:14:47Z",
   "owner": "RinPT95",
   "repos": [
     {
@@ -9,7 +9,7 @@
       "description": "RinPC-Audit - Công cụ PowerShell kiểm tra nghiệm thu cấu hình phần cứng, bản quyền phần mềm, quét Virus/Hack Tools và xuất biên bản Word (.docx) toàn diện",
       "homepage": "",
       "default_branch": "main",
-      "pushed_at": "2026-12-20T12:13:53Z"
+      "pushed_at": "2026-12-25T13:34:25Z"
     },
     {
       "name": "ScanRinPro",
@@ -17,7 +17,7 @@
       "description": "ScanRinPro v2.0 — Phần mềm quét tài liệu giấy A4 thông minh AI, tự bắt 4 điểm & làm phẳng không méo chữ (Liquid Glass UI)",
       "homepage": "",
       "default_branch": "main",
-      "pushed_at": "2026-12-21T04:08:29Z"
+      "pushed_at": "2026-12-25T15:03:18Z"
     },
     {
       "name": "RinFix",
@@ -59,8 +59,8 @@
       "assets": []
     },
     "RinPT95/ScanRinPro": {
-      "tag_name": "v5.2.0",
-      "published_at": "2026-12-20T15:26:42Z",
+      "tag_name": "v5.3.0",
+      "published_at": "2026-12-25T15:03:18Z",
       "assets": []
     },
     "RinPT95/RinFix": {
