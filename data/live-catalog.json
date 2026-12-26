@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-25T22:14:47Z",
+  "syncedAt": "2026-12-26T03:30:26Z",
   "owner": "RinPT95",
   "repos": [
     {
@@ -153,7 +153,7 @@
           "name": "RinKey_Setup_2.10.1.exe",
           "browser_download_url": "https://github.com/RinPT95/RinKey/releases/download/v2.10.1/RinKey_Setup_2.10.1.exe",
           "size": 24229768,
-          "download_count": 2,
+          "download_count": 3,
           "digest": "sha256:5f2ae17c4abe6e259af62aecbe1394e7645041b2ce95a77f1fa5293f876fb705"
         },
         {
@@ -167,7 +167,7 @@
           "name": "SHA256SUMS.txt",
           "browser_download_url": "https://github.com/RinPT95/RinKey/releases/download/v2.10.1/SHA256SUMS.txt",
           "size": 679,
-          "download_count": 2,
+          "download_count": 3,
           "digest": "sha256:1798e2ca75d453e7014554500eba14b1d40daf990fe43206c5c453570c8843c6"
         }
       ]
