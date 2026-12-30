@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-12-28T03:31:35Z",
+  "syncedAt": "2026-12-30T03:51:33Z",
   "owner": "RinPT95",
   "repos": [
     {
@@ -41,7 +41,7 @@
       "description": "RinKey - Phần mềm gõ Tiếng Việt hiện đại, siêu mượt cho Windows (Hỗ trợ Hook/IME & AutoCAD/MicroStation)",
       "homepage": "",
       "default_branch": "main",
-      "pushed_at": "2026-12-24T18:15:19Z"
+      "pushed_at": "2026-12-30T01:19:45Z"
     },
     {
       "name": "Rin-ConvertPDF",
@@ -111,64 +111,64 @@
       ]
     },
     "RinPT95/RinKey": {
-      "tag_name": "v2.10.1",
-      "published_at": "2026-12-24T18:23:47Z",
+      "tag_name": "v2.11.0",
+      "published_at": "2026-12-30T01:23:21Z",
       "assets": [
         {
-          "name": "RinKey_macOS_Universal_2.10.1.dmg",
-          "browser_download_url": "https://github.com/RinPT95/RinKey/releases/download/v2.10.1/RinKey_macOS_Universal_2.10.1.dmg",
-          "size": 1099840,
+          "name": "RinKey_macOS_Universal_2.11.0.dmg",
+          "browser_download_url": "https://github.com/RinPT95/RinKey/releases/download/v2.11.0/RinKey_macOS_Universal_2.11.0.dmg",
+          "size": 1099726,
           "download_count": 1,
-          "digest": "sha256:ec173424b74b79141095c4494e9b0e85941713331f46220e59ed86ac05d21e05"
+          "digest": "sha256:74ef7eb29765e28640256e496cec8ebb6e6ea1bb34856b6d12f52d276bc84b50"
         },
         {
-          "name": "RinKey_macOS_Universal_2.10.1.zip",
-          "browser_download_url": "https://github.com/RinPT95/RinKey/releases/download/v2.10.1/RinKey_macOS_Universal_2.10.1.zip",
-          "size": 796092,
+          "name": "RinKey_macOS_Universal_2.11.0.zip",
+          "browser_download_url": "https://github.com/RinPT95/RinKey/releases/download/v2.11.0/RinKey_macOS_Universal_2.11.0.zip",
+          "size": 796328,
           "download_count": 1,
-          "digest": "sha256:aeda9498d680011cf79f35b51f4490881e7fc909790202c3983dcb9601700fcc"
+          "digest": "sha256:a6ba7a6c4322b7350c0d6feccd7e455402321db65c201048160fb4869f63061c"
         },
         {
-          "name": "RinKey_Portable_2.10.1.exe",
-          "browser_download_url": "https://github.com/RinPT95/RinKey/releases/download/v2.10.1/RinKey_Portable_2.10.1.exe",
-          "size": 1614336,
+          "name": "RinKey_Portable_2.11.0.exe",
+          "browser_download_url": "https://github.com/RinPT95/RinKey/releases/download/v2.11.0/RinKey_Portable_2.11.0.exe",
+          "size": 1620992,
           "download_count": 1,
-          "digest": "sha256:2efa21e476989b77ec27f4597288b7240f240ee200bd525fe1fae83df9f3e40f"
+          "digest": "sha256:c72c5d160def3bba975dcbba00191102ca63d20aac98cfdfb467320064d55c33"
         },
         {
-          "name": "RinKey_Portable_2.10.1_win-x64.zip",
-          "browser_download_url": "https://github.com/RinPT95/RinKey/releases/download/v2.10.1/RinKey_Portable_2.10.1_win-x64.zip",
-          "size": 31170321,
+          "name": "RinKey_Portable_2.11.0_win-x64.zip",
+          "browser_download_url": "https://github.com/RinPT95/RinKey/releases/download/v2.11.0/RinKey_Portable_2.11.0_win-x64.zip",
+          "size": 31172874,
+          "download_count": 1,
+          "digest": "sha256:6f9630a6a54249ea7ba0b7762b3b6e474c7886cbec012ea594b69d792cbc692c"
+        },
+        {
+          "name": "RinKey_Portable_2.11.0_win-x86.zip",
+          "browser_download_url": "https://github.com/RinPT95/RinKey/releases/download/v2.11.0/RinKey_Portable_2.11.0_win-x86.zip",
+          "size": 28615719,
+          "download_count": 1,
+          "digest": "sha256:90b08f82df00c2a2cba04030adfdba23b0cd2d424313ef172b3c2f627513ce22"
+        },
+        {
+          "name": "RinKey_Setup_2.11.0.exe",
+          "browser_download_url": "https://github.com/RinPT95/RinKey/releases/download/v2.11.0/RinKey_Setup_2.11.0.exe",
+          "size": 24233722,
           "download_count": 2,
-          "digest": "sha256:a54ee8e6bfbb2425635844baba025e4c4fff50e68c000a353af751f2df84ae82"
+          "digest": "sha256:f6fac264c309a9921ad648b7a23bfd208d6535f0f79aea631ee695cae85f2307"
         },
         {
-          "name": "RinKey_Portable_2.10.1_win-x86.zip",
-          "browser_download_url": "https://github.com/RinPT95/RinKey/releases/download/v2.10.1/RinKey_Portable_2.10.1_win-x86.zip",
-          "size": 28613186,
+          "name": "RinKey_Setup_2.11.0_x86.exe",
+          "browser_download_url": "https://github.com/RinPT95/RinKey/releases/download/v2.11.0/RinKey_Setup_2.11.0_x86.exe",
+          "size": 22150337,
           "download_count": 1,
-          "digest": "sha256:45fb25cbdb347c736fc962e249255cbfd784de00bb73915f3790fefaa4a8207b"
-        },
-        {
-          "name": "RinKey_Setup_2.10.1.exe",
-          "browser_download_url": "https://github.com/RinPT95/RinKey/releases/download/v2.10.1/RinKey_Setup_2.10.1.exe",
-          "size": 24229768,
-          "download_count": 4,
-          "digest": "sha256:5f2ae17c4abe6e259af62aecbe1394e7645041b2ce95a77f1fa5293f876fb705"
-        },
-        {
-          "name": "RinKey_Setup_2.10.1_x86.exe",
-          "browser_download_url": "https://github.com/RinPT95/RinKey/releases/download/v2.10.1/RinKey_Setup_2.10.1_x86.exe",
-          "size": 22150476,
-          "download_count": 1,
-          "digest": "sha256:cb223536abc7471ce7f17e93f6b7bd6f37ecf45fe247b514bca31ee794972fe0"
+          "digest": "sha256:3ed5e85322dd2c24bbdeefabda68d47e627ae20d72b79110f9a4b8690c5ec7cb"
         },
         {
           "name": "SHA256SUMS.txt",
-          "browser_download_url": "https://github.com/RinPT95/RinKey/releases/download/v2.10.1/SHA256SUMS.txt",
+          "browser_download_url": "https://github.com/RinPT95/RinKey/releases/download/v2.11.0/SHA256SUMS.txt",
           "size": 679,
-          "download_count": 4,
-          "digest": "sha256:1798e2ca75d453e7014554500eba14b1d40daf990fe43206c5c453570c8843c6"
+          "download_count": 2,
+          "digest": "sha256:46727933d5195f3ea219f3a50a2cc91350c83a4901776ef4478cc800e74cf26a"
         }
       ]
     },
